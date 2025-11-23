@@ -1,0 +1,526 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+/* start nav */
+
+#home {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.37)),
+    url(images/home_bg.jpeg);
+  height: 120vh;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-around;
+}
+
+.logo img {
+  width: 80px;
+  padding-right: 600px;
+  padding-top: 10px;
+}
+
+.anchor a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px ;
+  font-size: 20px;
+}
+
+.anchor a:hover{
+  border-bottom:2px solid #e4b95b;
+}
+
+.anchor {
+  padding-top: 35px;
+}
+
+.adress {
+  text-align: center;
+  padding-top: 240px;
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.adress h1 {
+  font-size: 35px;
+}
+
+.highlight {
+  color: rgb(255, 217, 0);
+}
+
+.adress button {
+  color: white;
+  background-color: transparent;
+  border: 2px solid 1px;
+  border-radius: 18px;
+  width: 138px;
+  height: 50px;
+  border-color: white;
+}
+.adress button:hover {
+  background-color: rgba(0, 0, 65, 0.493);
+  transition: all 1s;
+}
+/* end nav */
+/* START ABOUT */
+#about {
+  padding-top: 50px;
+  margin-bottom: 60px;
+}
+
+.head {
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+.head h1 {
+  color: #383848;
+}
+
+.head p {
+  color: #9b9c9d;
+}
+
+.info {
+  padding-top: 50px;
+}
+
+.info button:hover {
+  background-color: #0000ff7e;
+  transition: all 1s;
+}
+
+.info p {
+  color: #9b9c9d;
+}
+
+.info button {
+  margin-top: 20px;
+  background-color: #383848;
+  color: #f4f4f4;
+  border: solid transparent;
+  width: 140px;
+  height: 40px;
+  border-radius: 15px;
+}
+
+.information {
+  display: flex;
+  justify-content: space-around;
+}
+
+.infoimg img {
+  width: 350px;
+}
+
+/* <!-- START OFFERS --> */
+#offers {
+  text-align: center;
+  background-image: url(images/offer-background.jpg);
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+#offers h2 {
+  color: #ffff;
+}
+
+#offers h1 {
+  color: #e4b95b;
+  font-size: 40px;
+}
+
+#offers p {
+  color: #d7dbdf;
+}
+
+#offers .offers-item .highlight-item {
+  font-size: 25px;
+  padding-left: 5px;
+  color: #e4b95b;
+}
+
+#offers .offers-item del {
+  color: #ffffff;
+}
+
+#offers .offers-item {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 50px;
+}
+
+#offers .offers-item img {
+  width: 200px;
+  animation: spin 6s linear infinite;
+  }
+
+  @keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+#offers .offers-item img:hover{
+  animation: none;
+}
+
+/* <!-- END OFFERS --> */
+/* START MENU */
+#menu {
+  background-color: #f4f2ed;
+  padding: 0 5rem;
+  padding-top: 30px;
+  padding-bottom: 80px;
+}
+#menu .container .title {
+  text-align: center;
+}
+#menu .container .title h1 {
+  color: #383848;
+}
+#menu .menu-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#menu .menu-items .menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px;
+}
+#menu .menu-items .menu-item img {
+  width: 80px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+#menu .menu-items .menu-item h3 {
+  color: #383848;
+  border-bottom: 1px dashed #c2bdbd;
+  padding-bottom: 10px;
+  position: relative;
+}
+#menu .menu-items .menu-item span {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 20px;
+  padding-left: 5px;
+  color: #e4b95b;
+}
+#menu .btn {
+  background-color: #e4b95b;
+  margin-top: 20px;
+  color: #fff;
+  border: solid transparent;
+  width: 200px;
+  height: 40px;
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto 0;
+}
+#menu .btn:hover {
+  background-color: #383848;
+  transition: all 1s;
+}
+/* END MENU */
+/* SART TIME */
+#daytime{
+  background-image: url(images/daytime_bg.jpeg);
+  padding: 0 5rem;
+  padding-top: 20px;
+  padding-bottom: 10px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#daytime .container .daytime-items{
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  color: #fff;
+}
+/* END TIME */
+/* START GALLERY */
+#gallery{
+  background-image: url(images/offer-background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 8rem 0 6rem;
+  text-align: center;
+}
+#gallery .container h2{
+  font-size: 30px;
+  color: #ffff;
+}
+#gallery .container .gallery-img img{
+  width: 350px;
+  height: 220px;
+  border-radius: 15px;
+  margin: 20px;
+}
+
+/* START Contact */
+
+#contact{
+  padding: 5rem 0;
+  background-color: #f4f4f4;
+  padding-left: 150px;
+}
+
+#contact .contact-contant{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+#contact .contact-contant .contact-info{
+  width: 50%;
+}
+
+#contact .contact-contant .contact-info div{
+  margin: 30px 0;
+  line-height: 1.7;
+}
+
+#contact .contact-contant .contact-info h3{
+  font-size: 28px;
+  color: #383848;
+  margin-bottom: 10px;
+}
+
+#contact .contact-contant .contact-info p{
+  color: #919191;
+}
+
+#contact .contact-contant .contact-info i{
+  color: #e4b95b;
+  margin-right: 5px;
+}
+
+#contact .contact-contant .contact-info a i{
+  color: #fff;
+  background-color: #383848;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+#contact .contact-contant .contact-info a i:hover{
+  background-color: #e4b95b;
+  color: #383848;
+}
+
+form{
+  width: 50%;
+}
+
+form input,
+textarea{
+  display: block;
+  padding: 20px 15px;
+  margin: 20px 0;
+  width: 80%;
+  border: none;
+  background-color: #e3e2dd;
+}
+
+#contact .btn{
+  background-color: #e4b95b;
+  margin-top: 20px;
+  color: #fff;
+  border: solid transparent;
+  width: 150px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+#contact .btn:hover{
+  background-color: #383848;
+  transition: all 1s;
+}
+
+/* END Contact */
+
+/* START FOOTER */
+#footer{
+  background-color: #383848;
+  color: #fff;
+  text-align: center;
+  padding: 5px 0;
+  font-size: 14px;
+}
+
+#footer a{
+  color: #fff;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+@media (max-width: 600px) {
+
+  /* ===== NAVBAR ===== */
+  .nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo img {
+    padding: 0;
+    width: 60px;
+    margin-bottom: 10px;
+  }
+
+  .anchor {
+    padding-top: 10px;
+  }
+
+  .anchor a {
+    display: inline-block;
+    padding: 10px 5px;
+    font-size: 16px;
+  }
+
+  #home {
+    height: 100vh;
+    background-size: cover;
+  }
+
+  .adress {
+    padding-top: 150px;
+  }
+
+  .adress h1 {
+    font-size: 22px;
+    padding: 0 10px;
+  }
+
+  .adress p {
+    font-size: 14px;
+  }
+
+  .adress button {
+    width: 120px;
+    height: 45px;
+  }
+
+
+  /* ===== ABOUT ===== */
+  .information {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .infoimg img {
+    width: 250px;
+    margin-top: 20px;
+  }
+
+
+
+  /* ===== OFFERS ===== */
+  #offers .offers-item {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  #offers .offers-item img {
+    width: 150px;
+  }
+
+
+
+  /* ===== MENU ===== */
+  #menu {
+    padding: 0 1rem;
+  }
+
+  #menu .menu-items {
+    flex-direction: column;
+  }
+
+  #menu .menu-items .menu-item {
+    flex-direction: column;
+    margin: 20px 0;
+    text-align: center;
+  }
+
+  #menu .menu-items .menu-item img {
+    margin: 0 0 15px 0;
+  }
+
+  #menu .btn {
+    width: 160px;
+  }
+
+
+
+  /* ===== DAYTIME ===== */
+  #daytime {
+    padding: 0 1rem;
+  }
+
+  #daytime .daytime-items {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+
+
+  /* ===== GALLERY ===== */
+  #gallery .container .gallery-img img {
+    width: 90%;
+    height: auto;
+    margin: 10px 0;
+  }
+
+  #gallery {
+    padding: 3rem 0;
+  }
+
+
+
+  /* ===== CONTACT ===== */
+  #contact {
+    padding: 2rem 1rem;
+  }
+
+  #contact .contact-contant {
+    flex-direction: column;
+  }
+
+  #contact .contact-contant .contact-info {
+    width: 100%;
+  }
+
+  form {
+    width: 100%;
+  }
+
+  form input,
+  textarea {
+    width: 95%;
+    margin: 10px 0;
+  }
+
+
+
+  /* ===== FOOTER ===== */
+  #footer {
+    font-size: 12px;
+  }
+/* END FOOTER */
